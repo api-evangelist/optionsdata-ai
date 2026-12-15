@@ -66,7 +66,7 @@
 
 OptionsData.ai provides US options market data for assistants and software, offering real-time quotes, trades, open interest, volume, implied volatility and Greeks. The service delivers data via a REST API and an MCP JSON‑RPC interface. Access requires an invite and API key, and the platform does not execute trades or give investment advice. Documentation and onboarding are available through the readme page, while pricing details are not publicly listed.
 
-**Areas:** Finance · Market Data · Options · Artificial Intelligence · options data · WebSocket streaming · US equity options · real‑time market data
+**Areas:** Finance · Market Data · Options · Artificial Intelligence · Options Data · API · WebSocket · US Equity Options
 
 ## OptionsData.ai on APIs.io
 
@@ -74,11 +74,17 @@ Everything profiled for OptionsData.ai is published on APIs.io rather than in th
 
 ### APIs (1)
 
-- [OptionsData API](https://apis.io/apis/optionsdata-ai/optionsdata-api/) — Provides US options market data via REST and MCP interfaces, including quotes, trades, open interest, volume, IV and Greeks.
+- [OptionsData.ai API](https://apis.io/apis/optionsdata-ai/optionsdata-ai-api/) — OptionsData.ai API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-15); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OptionsData.ai API Rules](https://apis.io/rules/optionsdata-ai/optionsdata-ai-rules/)
 
 #### Security (1)
 
