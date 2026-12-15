@@ -66,11 +66,15 @@
 
 OptionsData.ai provides US options market data for assistants and software, offering real-time quotes, trades, open interest, volume, implied volatility and Greeks. The service delivers data via a REST API and an MCP JSON‑RPC interface. Access requires an invite and API key, and the platform does not execute trades or give investment advice. Documentation and onboarding are available through the readme page, while pricing details are not publicly listed.
 
-**Areas:** Finance · MarketData · Options · API · AI
+**Areas:** Finance · Market Data · Options · Artificial Intelligence · options data · WebSocket streaming · US equity options · real‑time market data
 
 ## OptionsData.ai on APIs.io
 
 Everything profiled for OptionsData.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/optionsdata-ai/](https://apis.io/providers/optionsdata-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [OptionsData API](https://apis.io/apis/optionsdata-ai/optionsdata-api/) — Provides US options market data via REST and MCP interfaces, including quotes, trades, open interest, volume, IV and Greeks.
 
 ### Published properties
 
@@ -94,25 +98,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.8** — emerging · rubric 0.27.0 · scored 2026-11-12
+**Kin Score 9.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 35.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 34.2 |
+| Access clarity | 27.7 |
 
-**Agent readiness 6.7** — agent-aware
+**Agent readiness 3.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -131,8 +135,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 6.9** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/optionsdata-ai/](https://apis.io/providers/optionsdata-ai/).
 
